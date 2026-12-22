@@ -2,7 +2,7 @@
 
 **Trabalho Computacional: Geração e Observação de Variáveis Aleatórias**
 
-Disciplina: Estatística para Engenharia - TI 0111
+Disciplina: Estatística para Engenharia - TI0111
 
 ## Questões
 
@@ -33,10 +33,15 @@ Disciplina: Estatística para Engenharia - TI 0111
    - Calcular a média e variância da Variável Aleatória gerada
    - Arquivo: [GaussianDistribution.py](GaussianDistribution.py)
 
-## Como executar
+## Requisitos
 
 ```
 pip install matplotlib
+```
+
+## Como executar
+
+```
 python UniformDistribution.py
 ```
 
@@ -46,7 +51,7 @@ python UniformDistribution.py
 
 **Computational assignment: Generation and Observation of Random Variables**
 
-Course: Statistics for Engineering - TI 0111
+Course: Statistics for Engineering - TI0111
 
 1. Generate a sequence of random variables (10,000 samples) with a uniform distribution on the interval [3, 7]: [UniformDistribution.py](UniformDistribution.py)
 2. Generate a sequence of random variables with an exponential distribution (10,000 samples) with parameter λ = 4: [ExponentialDistribution.py](ExponentialDistribution.py)

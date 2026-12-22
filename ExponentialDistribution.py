@@ -1,16 +1,18 @@
 import math
 import matplotlib.pyplot as plt
 
-# inicialização das listas de valores e números aleatórios
+# inicialização das listas de valores e da CDF
 valor = []
-num = []
+cdf = []
 
-# parâmetros da distribuição exponencial
+# parâmetro da distribuição exponencial: taxa lambda (h)
 h = 4
+
+# multiplicador (a) e incremento (b) do gerador congruente linear
 a = 3
 b = 7
 
-# inicialização da semente do gerador de números aleatórios e do módulo
+# inicialização da semente (seed) e do módulo (m) do gerador congruente linear
 seed = 10
 m = 2**32
 
@@ -20,25 +22,25 @@ for i in range(10000):
    seed = (a * seed + b) % m
    r = seed / m
 
-   # cálculo do valor da amostra com distribuição exponencial
+   # aplicando a transformação inversa para obter uma amostra da distribuição exponencial
    w = math.log(1-r)/h*(-1)
 
-   # adição da amostra e número aleatório às listas
+   # adição da amostra à lista
    valor.append(w)
-   num.append(r)
 
-   # ordenação das listas para plotagem da CDF
+   # ordenação da lista para plotagem da CDF
    valor.sort(reverse=False)
-   num.sort(reverse=False)
 
-# cálculo da média e variância teóricas
-U = float('%g' % max(valor))
-O = float('%g' % max(num))
-lb = (-1)*math.log(1-O)/U
-
-E = 1/lb
+# cálculo da média das amostras
+E = sum(valor)/10000
 print("Media {}".format(E))
-Var = 1/lb**2
+
+# laço para calcular a variância das amostras
+total = 0
+for i in range(10000):
+   total += (valor[i] - E)**2
+
+Var = total/10000
 print("Variancia {}".format(Var))
 
 # plotando o histograma das variáveis aleatórias geradas
@@ -46,7 +48,12 @@ plt.hist(valor,20)
 plt.title("Histograma")
 plt.show()
 
+# laço para calcular a CDF
+for i in range(10000):
+   # cálculo da proporção de amostras menores ou iguais a cada valor e adição na lista
+   cdf.append((i + 1) / 10000)
+
 # plotando a função de distribuição acumulada (CDF)
-plt.plot(valor,num)
+plt.plot(valor,cdf)
 plt.title("CDF")
 plt.show()

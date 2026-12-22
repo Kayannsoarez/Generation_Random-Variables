@@ -43,6 +43,9 @@ pip install matplotlib
 
 ```
 python UniformDistribution.py
+python ExponentialDistribution.py
+python CauchyDistribution.py
+python GaussianDistribution.py
 ```
 
 ---

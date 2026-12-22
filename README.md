@@ -20,9 +20,7 @@ Disciplina: Estatística para Engenharia - TI 0111
 
 3. Gerar uma sequência de variáveis aleatórias com distribuição de Cauchy (10000 amostras), considerando $\alpha = 3$, com a seguinte pdf:
 
-   ```math
-   p_X(x) = \frac{\alpha/\pi}{x^2 + \alpha^2}, \quad -\infty < x < \infty, \quad \alpha > 0
-   ```
+   $\displaystyle p_X(x) = \frac{\alpha/\pi}{x^2 + \alpha^2}, \quad -\infty < x < \infty, \quad \alpha > 0$
 
    - Mostrar o histograma
    - Mostrar o gráfico da CDF (Cumulative Distribution Function)

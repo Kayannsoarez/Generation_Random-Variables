@@ -1,17 +1,58 @@
 # Generation Random Variables
 
-### Geração e observação de variáveis aleatórias.
+**Trabalho Computacional: Geração e Observação de Variáveis Aleatórias**
 
-1. Gerar uma sequência de variáveis aleatória (10000 amostras) com distribuição uniforme no intervalo [3, 7].
-2. Gerar uma sequência de variáveis aleatória com distribuição exponencial (10000 amostras) com parâmetro λ = 4.
-3. Gerar uma sequência de variáveis aleatória com distribuição de Cauchy (10000 amostras), considerando α = 3.
-4. Gerar uma sequência de variáveis aleatória com distribuição gaussiana(10000 amostras)com média µ=2 e variância σ =3.
+Disciplina: Estatística para Engenharia - TI 0111
 
-----------------------------------------------------------------------------------------------------------------------
+## Questões
 
-### Generation and observation of random variables.
+1. Gerar uma sequência de variáveis aleatórias (10000 amostras) com distribuição uniforme no intervalo [3, 7].
+   - Mostrar o histograma
+   - Mostrar o gráfico da CDF (Cumulative Distribution Function)
+   - Calcular a média e variância da Variável Aleatória gerada
+   - Arquivo: [UniformDistribution.py](UniformDistribution.py)
 
-1. Generate a random sequence of variables (10,000 samples) with uniform distribution in the interval [3, 7].
-2. Generate a random variable sequence with exponential distribution (10000 samples) with parameter λ = 4.
-3. Generate a random sequence of variables with Cauchy distribution (10000 samples), considering α = 3.
-4. Generate a random variable sequence with Gaussian distribution (10000 samples) with mean μ = 2 and variance σ = 3.
+2. Gerar uma sequência de variáveis aleatórias com distribuição exponencial (10000 amostras) com parâmetro λ = 4.
+   - Mostrar o histograma
+   - Mostrar o gráfico da CDF (Cumulative Distribution Function)
+   - Calcular a média e variância da Variável Aleatória gerada
+   - Arquivo: [ExponentialDistribution.py](ExponentialDistribution.py)
+
+3. Gerar uma sequência de variáveis aleatórias com distribuição de Cauchy (10000 amostras), considerando $\alpha = 3$, com a seguinte pdf:
+
+   ```math
+   p_X(x) = \frac{\alpha/\pi}{x^2 + \alpha^2}, \quad -\infty < x < \infty, \quad \alpha > 0
+   ```
+
+   - Mostrar o histograma
+   - Mostrar o gráfico da CDF (Cumulative Distribution Function)
+   - Calcular a média e variância da Variável Aleatória gerada
+   - Arquivo: [CauchyDistribution.py](CauchyDistribution.py)
+
+4. Gerar uma sequência de variáveis aleatórias com distribuição gaussiana (10000 amostras) com média µ = 2 e variância σ = 3.
+   - Mostrar o histograma
+   - Mostrar o gráfico da CDF (Cumulative Distribution Function)
+   - Calcular a média e variância da Variável Aleatória gerada
+   - Arquivo: [GaussianDistribution.py](GaussianDistribution.py)
+
+## Como executar
+
+```
+pip install matplotlib
+python UniformDistribution.py
+```
+
+---
+
+## English
+
+**Computational assignment: Generation and Observation of Random Variables**
+
+Course: Statistics for Engineering - TI 0111
+
+1. Generate a sequence of random variables (10,000 samples) with a uniform distribution on the interval [3, 7]: [UniformDistribution.py](UniformDistribution.py)
+2. Generate a sequence of random variables with an exponential distribution (10,000 samples) with parameter λ = 4: [ExponentialDistribution.py](ExponentialDistribution.py)
+3. Generate a sequence of random variables with a Cauchy distribution (10,000 samples), with α = 3: [CauchyDistribution.py](CauchyDistribution.py)
+4. Generate a sequence of random variables with a Gaussian distribution (10,000 samples) with mean µ = 2 and variance σ = 3: [GaussianDistribution.py](GaussianDistribution.py)
+
+For each one: show the histogram, show the CDF (Cumulative Distribution Function) plot, and calculate the mean and variance of the generated random variable.
